@@ -6,7 +6,7 @@
   badge: "arXiv 2026"
   image: "images/roboverify-cover.gif"
   image_alt: "RoboVerify: parallel candidate generation, self-verification, and robot execution"
-  authors: '[<span class="me">Yize Liu&#42;</span>](https://yzliu84.github.io/), [Jacky Kwok&#42;](https://jackyk02.github.io/), [Yining Hong](https://evelinehong.github.io/), [Luis Pabon](https://luispabon.info/), [Jadelynn Dao](https://jadee-dao.github.io/), [Zhi Cao](https://excitedbutter.github.io/), [Chongkai Gao](https://chongkaigao.com/), [Yejin Choi](https://yejinc.github.io/), [Azalia Mirhoseini](https://www.azaliamirhoseini.com/), [Leonidas Guibas](https://profiles.stanford.edu/leonidas-guibas), [Marco Pavone](https://profiles.stanford.edu/marco-pavone?tab=bio).'
+  authors: '<span class="me">Yize Liu&#42;</span>, [Jacky Kwok&#42;](https://jackyk02.github.io/), [Yining Hong](https://evelinehong.github.io/), [Luis Pabon](https://luispabon.info/), [Jadelynn Dao](https://jadee-dao.github.io/), [Zhi Cao](https://excitedbutter.github.io/), [Chongkai Gao](https://chongkaigao.com/), [Yejin Choi](https://yejinc.github.io/), [Azalia Mirhoseini](https://www.azaliamirhoseini.com/), [Leonidas Guibas](https://profiles.stanford.edu/leonidas-guibas), [Marco Pavone](https://profiles.stanford.edu/marco-pavone?tab=bio).'
   note: "*Equal contribution."
   note_zh: "*共同贡献。"
   venue: "**arXiv preprint**, arXiv:2611.40769 (2026)."
@@ -23,7 +23,7 @@
   badge: "arXiv 2026"
   image: "images/memryoshka-demo-cover.png"
   image_alt: "Memryoshka video memory demo: retained visual tokens highlighted on a Tears of Steel frame"
-  authors: '[Ahmadreza Jeddi&#42;†](https://armenjeddi.github.io/), [Enming Zhang&#42;](https://www.linkedin.com/in/enming-z-326a30356/), [Jasper Gerigk](https://jaspergerigk.com/), [Shivam Chandhok](https://scholar.google.com/citations?user=ZER2BeIAAAAJ), [Mozhgan Nasr Azadani](https://mozhgan91.github.io/), [Hakki Can Karaimer](https://karaimer.github.io/), [<span class="me">Yize Liu</span>](https://yzliu84.github.io/), [Leonid Sigal](https://www.cs.ubc.ca/~lsigal/), [Igor Gilitschenski](https://www.gilitschenski.org/igor/), [Konstantinos G. Derpanis](https://csprofkgd.github.io/), [Marco Pavone](https://web.stanford.edu/~pavone/), [Babak Taati](https://www.cs.toronto.edu/~taati/).'
+  authors: '[Ahmadreza Jeddi&#42;†](https://armenjeddi.github.io/), [Enming Zhang&#42;](https://www.linkedin.com/in/enming-z-326a30356/), [Jasper Gerigk](https://jaspergerigk.com/), [Shivam Chandhok](https://scholar.google.com/citations?user=ZER2BeIAAAAJ), [Mozhgan Nasr Azadani](https://mozhgan91.github.io/), [Hakki Can Karaimer](https://karaimer.github.io/), <span class="me">Yize Liu</span>, [Leonid Sigal](https://www.cs.ubc.ca/~lsigal/), [Igor Gilitschenski](https://www.gilitschenski.org/igor/), [Konstantinos G. Derpanis](https://csprofkgd.github.io/), [Marco Pavone](https://web.stanford.edu/~pavone/), [Babak Taati](https://www.cs.toronto.edu/~taati/).'
   note: "*Equal contribution. †Corresponding author."
   note_zh: "*共同贡献。†通讯作者。"
   venue: "**arXiv preprint**, arXiv:2611.35456 (2026)."
