@@ -6,7 +6,9 @@
   badge: "arXiv 2026"
   image: "images/roboverify-cover.gif"
   image_alt: "RoboVerify: parallel candidate generation, self-verification, and robot execution"
-  authors: '<span class="me">Yize Liu</span>, Jacky Kwok, Yining Hong, Luis Pabon, Jadelynn Dao, Zhi Cao, Chongkai Gao, Yejin Choi, Azalia Mirhoseini, Leonidas Guibas, Marco Pavone.'
+  authors: '<span class="me">Yize Liu&#42;</span>, Jacky Kwok&#42;, Yining Hong, Luis Pabon, Jadelynn Dao, Zhi Cao, Chongkai Gao, Yejin Choi, Azalia Mirhoseini, Leonidas Guibas, Marco Pavone.'
+  note: "*Equal contribution."
+  note_zh: "*共同贡献。"
   venue: "**arXiv preprint**, arXiv:2611.40769 (2026)."
   venue_zh: "**arXiv 预印本**，arXiv:2611.40769（2026）。"
   links:
