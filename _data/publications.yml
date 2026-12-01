@@ -2,6 +2,18 @@
 # `authors`, `venue` and `note` are Markdown. Wrap your own name in <span class="me">…</span>.
 # Use either `image` or `video` for the teaser. `links` render as pill buttons.
 # *_zh fields (note_zh, venue_zh, authors_zh, link label_zh) are used on the Chinese page.
+- title: "RoboVerify: A Self-Verification Framework for Agentic Robotics"
+  badge: "arXiv 2026"
+  image: "images/roboverify-cover.gif"
+  image_alt: "RoboVerify: parallel candidate generation, self-verification, and robot execution"
+  authors: '<span class="me">Yize Liu</span>, Jacky Kwok, Yining Hong, Luis Pabon, Jadelynn Dao, Zhi Cao, Chongkai Gao, Yejin Choi, Azalia Mirhoseini, Leonidas Guibas, Marco Pavone.'
+  venue: "**arXiv preprint**, arXiv:2611.40769 (2026)."
+  venue_zh: "**arXiv 预印本**，arXiv:2611.40769（2026）。"
+  links:
+    - label: "Paper"
+      label_zh: "论文"
+      url: "https://arxiv.org/abs/2611.40769"
+
 - title: "ECoMEM: Explicit Concept Memory for Memory-Dependent Robot Control"
   badge: "arXiv 2026"
   award: "Best Paper Award of the Conference on Robot Learning (CoRL) · Memory"
