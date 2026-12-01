@@ -19,8 +19,8 @@
 
 - title: "Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs"
   badge: "arXiv 2026"
-  image: "images/memryoshka-cover.jpg"
-  image_alt: "Memryoshka architecture: encode video into nested token codes, store in fixed-size memory, and retrieve for a frozen language model"
+  image: "images/memryoshka-demo-cover.png"
+  image_alt: "Memryoshka video memory demo: retained visual tokens highlighted on a Tears of Steel frame"
   authors: 'Ahmadreza Jeddi&#42;†, Enming Zhang&#42;, Jasper Gerigk, Shivam Chandhok, Mozhgan Nasr Azadani, Hakki Can Karaimer, <span class="me">Yize Liu</span>, Leonid Sigal, Igor Gilitschenski, Konstantinos G. Derpanis, Marco Pavone, Babak Taati.'
   note: "*Equal contribution. †Corresponding author."
   note_zh: "*共同贡献。†通讯作者。"
