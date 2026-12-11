@@ -1,6 +1,7 @@
 # Research experiences, newest first. `advisors` is Markdown (links allowed).
 # *_zh fields are used on the Chinese page (zh.html); leave one out to fall back to English.
 - org: "Autonomous Systems Lab, Stanford University"
+  advisor_prefix: ", advised by "
   place: "CA, US"
   date: "Sept. 2026 – Present"
   role: "PhD student researcher"

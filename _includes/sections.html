@@ -34,7 +34,7 @@
     <span class="stamp"><img src="{{ e.logo }}" alt="{{ e.org }} logo" loading="lazy"></span>
     <div class="entry__body">
       <h3 class="entry__org">{{ org }}<span class="entry__place">{{ place }}</span></h3>
-      <p class="entry__role">{{ role }}{{ t.supervised_by }}{{ advisors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+      <p class="entry__role">{{ role }}{% if zh %}{{ t.supervised_by }}{% else %}{{ e.advisor_prefix | default: t.supervised_by }}{% endif %}{{ advisors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
     </div>
     <time class="entry__date">{{ date }}</time>
   </li>
