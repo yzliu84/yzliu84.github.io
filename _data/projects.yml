@@ -21,3 +21,15 @@
     lab: 中国 · 脑机智能全国重点实验室
     description: 采用台积电 CMOS 工艺设计了大规模模拟神经元阵列，模拟神经元的多种动态行为，加速生物神经网络动力学仿真。
     alt: 神经元阵列芯片及连接裸片与电路板的键合线
+
+- image: images/3d-interconnects.png
+  en:
+    title: 3D Chip Architecture with Ultra-Dense Interconnects for Large-Scale AI
+    lab: Stanford University
+    description: Designing a multilayer 3D chip architecture and circuits with ultra-dense vertical interconnects. The goal is to scale interlayer bandwidth linearly with chip area to ease data transfer bottlenecks in AI inference.
+    alt: Cutaway illustration of stacked chip layers linked by dense arrays of vertical interconnects
+  zh:
+    title: 面向大规模人工智能的超密集互连 3D 芯片架构
+    lab: 斯坦福大学
+    description: 正在设计采用超密集垂直互连的多层 3D 堆叠芯片架构与电路，旨在使层间带宽与芯片面积成正比，缓解 AI 推理中的数据传输瓶颈。
+    alt: 多层堆叠芯片剖面示意图，展示层间密集排列的垂直互连
