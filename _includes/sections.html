@@ -1,5 +1,5 @@
 {% comment %}
-  Education, research, publications and honors, rendered from _data/*.yml.
+  Education, research, publications, projects and honors, rendered from _data/*.yml.
   Shared by the English (index) and Chinese (zh.html) pages; on the Chinese page each
   field uses its *_zh twin when present and falls back to English otherwise.
 {% endcomment %}
@@ -74,8 +74,27 @@
 </div>
 </section>
 
+<section class="sec" id="previous-projects">
+{% include section-head.html num="05" title=t.sec.projects %}
+<div class="pubs">
+{% for project in site.data.projects %}
+  {% assign info = project[page.lang] %}
+  <article class="pub project">
+    <a class="pub__media" href="{{ project.image }}">
+      <img src="{{ project.image }}" alt="{{ info.alt | escape }}" loading="lazy">
+    </a>
+    <div class="pub__body">
+      <h3 class="pub__title">{{ info.title | escape }}</h3>
+      <p class="project__lab">{{ info.lab | escape }}</p>
+      <p class="pub__authors">{{ info.description | escape }}</p>
+    </div>
+  </article>
+{% endfor %}
+</div>
+</section>
+
 <section class="sec" id="honors">
-{% include section-head.html num="05" title=t.sec.honors %}
+{% include section-head.html num="06" title=t.sec.honors %}
 <ul class="honors">
 {% for h in site.data.honors %}
   {% if zh %}{% assign text = h.text_zh | default: h.text %}{% else %}{% assign text = h.text %}{% endif %}

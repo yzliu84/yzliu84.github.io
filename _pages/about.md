@@ -11,7 +11,7 @@ redirect_from:
 
 <!--
   English page. The Chinese twin is _pages/zh.md (served at /zh.html).
-  Entries live in _data/*.yml (education, research, publications, honors), shared by both pages;
+  Entries live in _data/*.yml (education, research, publications, projects, honors), shared by both pages;
   interface strings live in _data/i18n.yml. The About and Interests text is below.
 -->
 
@@ -33,7 +33,7 @@ Contact me by email **yizeliu@stanford.edu**.
 {% include sections.html %}
 
 <section class="sec" id="name">
-{% include section-head.html num="06" title=site.data.i18n.en.sec.name %}
+{% include section-head.html num="07" title=site.data.i18n.en.sec.name %}
 <div class="prose" markdown="1">
 
 How I came by my English name is a small story of its own. *Henry* actually began as a Chinese name, 亨利 (*Hēng Lì*), and the English name followed from its sound. The two characters come from the *I Ching* (*Book of Changes*): Qián (乾), the first of its hexagrams, opens with the four words 元亨利贞 (*yuán hēng lì zhēn*), and my name takes the middle two.
@@ -44,7 +44,7 @@ How I came by my English name is a small story of its own. *Henry* actually bega
 </section>
 
 <section class="sec" id="interests">
-{% include section-head.html num="07" title=site.data.i18n.en.sec.interests %}
+{% include section-head.html num="08" title=site.data.i18n.en.sec.interests %}
 <div class="prose" markdown="1">
 
 Beyond research, I enjoy exploring a wide range of subjects, especially unfamiliar fields that open up new ways of seeing the world. My interests include world history, East Asian history, politics, religious studies, esotericism, and archaeology—a field I once dreamed of studying. I also love reading fiction, from literary fiction to science fiction and Chinese fantasy (*xuanhuan*), which I find particularly captivating.

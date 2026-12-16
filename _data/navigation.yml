@@ -6,6 +6,8 @@ main:
     url: "#experience"
   - key: "publications"
     url: "#publications"
+  - key: "projects"
+    url: "#previous-projects"
   - key: "honors"
     url: "#honors"
   - key: "interests"

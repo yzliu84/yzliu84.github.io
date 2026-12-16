@@ -14,6 +14,7 @@ en:
     about: "About"
     experience: "Experience"
     publications: "Publications"
+    projects: "Projects"
     honors: "Honors"
     interests: "Interests"
   sec:
@@ -22,6 +23,7 @@ en:
     education: "Education"
     research: "Research Experience"
     publications: "Publications"
+    projects: "Previous Projects"
     honors: "Honors and Awards"
     interests: "Personal Interests"
   supervised_by: ", supervised by "
@@ -41,6 +43,7 @@ zh:
     about: "关于"
     experience: "经历"
     publications: "论文"
+    projects: "项目"
     honors: "荣誉"
     interests: "兴趣"
   sec:
@@ -49,6 +52,7 @@ zh:
     education: "教育经历"
     research: "科研经历"
     publications: "论文发表"
+    projects: "过往项目"
     honors: "荣誉奖项"
     interests: "个人兴趣"
   supervised_by: "，导师："
