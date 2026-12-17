@@ -1,12 +1,12 @@
 - image: images/battery-array.jpg
   en:
     title: Scalable and Releasable Solid-State Battery Array for Bio-Microrobots
-    lab: MIT Media Lab
+    lab: Massachusetts Institute of Technology
     description: Developed CMOS-compatible microbatteries to power microrobots for neuromodulation. The array supports parallel charging and discharging at scale.
     alt: Micrograph of square solid-state batteries connected by metal traces
   zh:
     title: 面向生物微机器人的可扩展、可释放固态电池阵列
-    lab: 麻省理工学院媒体实验室
+    lab: 麻省理工学院
     description: 开发了兼容 CMOS 工艺的微米级固态电池，为神经调控微机器人供电。阵列支持大规模并行充放电。
     alt: 显微镜下由金属走线连接的方形固态电池单元
 
