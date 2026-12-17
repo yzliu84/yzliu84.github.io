@@ -22,8 +22,11 @@
           Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
   --cjk: "Noto Serif SC", "Songti SC", "STSong", serif;
 
-  --col: 760px;           /* text column width on desktop */
-  --col-shift: clamp(0px, 8vw, 160px);   /* nudges the column from the left edge toward the middle */
+  /* Use the display as the desktop reference, even in a split window. */
+  --desktop: max(100vw, var(--desktop-width, 1440px));
+  --gutter: clamp(16px, 10vw - 48px, 40px);
+  --col: min(calc(100% - 2 * var(--gutter)), var(--preferred-width, 100%));
+  --col-shift: min(var(--preferred-left, 50%), calc((100% - var(--col)) / 2));
   --panel: rgba(241, 234, 220, 0.35);    /* translucent silk card behind each section */
 }
 
@@ -83,11 +86,11 @@ img, video { max-width: 100%; display: block; }
 #main.wrap {
   max-width: none;
   margin: 0;
-  padding: 0 max(40px, 6vw);
+  padding: 0;
   animation: none;
 }
 #main.wrap > * {
-  max-width: var(--col);
+  width: var(--col);
   margin-left: var(--col-shift);
   margin-right: auto;
 }
@@ -393,11 +396,11 @@ html[lang^="zh"] .footer__name span { font-family: var(--sans); font-weight: 600
 .footer__inner {
   max-width: none;
   margin: 0;
-  padding: 0 max(40px, 6vw) 64px;
+  padding: 0 0 64px;
 }
 .footer__inner > div:first-child,
 .footer__map {
-  max-width: var(--col);
+  width: var(--col);
   margin-left: var(--col-shift);
   margin-right: auto;
 }
@@ -412,32 +415,16 @@ html[lang^="zh"] .footer__name span { font-family: var(--sans); font-weight: 600
 .footer__map > * { max-width: 260px; }
 
 /* ==========================================================================
-   DESKTOP: lock the layout to the painting
-   The painting is always 100vw wide, so on desktop the column's offset and width
-   are fractions of the viewport too: 9% in and 51% wide, so the text ends at 60%.
-   Type stays at its normal size.
+   Keep the original 9% offset and 51% width until the right margin
+   matches the left. Then center the column and finally shrink it.
    ========================================================================== */
-@media (min-width: 1001px) {
-  #main.wrap { padding: 0; }
-  #main.wrap > *,
-  .footer__inner > div:first-child,
-  .footer__map {
-    width: 51vw;
-    max-width: none;
-    margin-left: 9vw;
-    margin-right: 0;
-  }
-  .footer__inner { padding-left: 0; padding-right: 0; }
-  .topbar__inner { padding-left: 6vw; padding-right: 6vw; }
-  .hero { grid-template-columns: minmax(0, 1fr) min(220px, 15vw); gap: min(36px, 2.5vw); }   /* photo: 220px, smaller only on narrow laptops */
-  .eyebrow { font-size: min(1.02rem, 1.13vw); }   /* stays on one line on narrower laptops */
+:root:not([data-small-screen]) {
+  --preferred-width: calc(var(--desktop) * .51);
+  --preferred-left: calc(var(--desktop) * .09);
 }
-
-/* ==========================================================================
-   RESPONSIVE
-   ========================================================================== */
-@media (max-width: 1000px) {
-  #main.wrap > *, .footer__inner > div:first-child, .footer__map { max-width: none; margin-left: 0; margin-right: 0; }
+@media (min-width: 761px) {
+  .hero { grid-template-columns: minmax(0, 1fr) min(220px, calc(var(--desktop) * .15)); gap: min(36px, calc(var(--desktop) * .025)); }
+  .eyebrow { font-size: min(1.02rem, calc(var(--desktop) * .0113)); }
 }
 @media (max-width: 760px) {
   /* Keep mobile type compact without disabling pinch zoom or changing desktop. */
@@ -467,7 +454,7 @@ html[lang^="zh"] .footer__name span { font-family: var(--sans); font-weight: 600
   .pub__media { max-width: 360px; }
 }
 @media (max-width: 640px) {
-  #main.wrap, .topbar__inner, .footer__inner { padding-left: 16px; padding-right: 16px; }
+  .topbar__inner { padding-left: 16px; padding-right: 16px; }
   .topbar__inner { padding-top: 16px; padding-bottom: 16px; }
   .timeline .entry { grid-template-columns: 44px minmax(0, 1fr); gap: 2px 14px; align-items: start; }
   .stamp { width: 44px; height: 44px; grid-row: 1 / span 2; }

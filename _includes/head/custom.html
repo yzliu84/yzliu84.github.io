@@ -15,7 +15,22 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600&text=%E5%88%98%E6%AF%85%E6%B3%BD&display=swap">
 <link rel="preload" as="image" href="images/bg/chushan/1.jpg?v=2">
-<link rel="stylesheet" href="assets/css/custom.css?v=38"/>
+<script>
+  // Preserve the full-screen column when a desktop window is resized.
+  (function () {
+    var previous;
+    function setDesktopWidth() {
+      var width = window.screen.width;
+      if (width === previous) return;
+      previous = width;
+      document.documentElement.style.setProperty('--desktop-width', width + 'px');
+      document.documentElement.toggleAttribute('data-small-screen', width <= 1000);
+    }
+    setDesktopWidth();
+    window.addEventListener('resize', setDesktopWidth);
+  })();
+</script>
+<link rel="stylesheet" href="assets/css/custom.css?v=39"/>
 
 <script type="text/x-mathjax-config"> MathJax.Hub.Config({ TeX: { equationNumbers: { autoNumber: "all" } } }); </script>
 <script type="text/x-mathjax-config">
