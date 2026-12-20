@@ -16,13 +16,9 @@ lang: zh
 {% include section-head.html num="01" title=site.data.i18n.zh.sec.about %}
 <div class="prose" markdown="1">
 
-我是**斯坦福大学**电子工程专业的博士研究生。
-
-本科毕业于浙江大学信息与电子工程学院，主修**电子科学与技术**，并在竺可桢学院辅修**创新与创业管理强化班**（荣誉）。
+我是**斯坦福大学**电子工程专业的博士研究生, 导师为[Marco Pavone](https://web.stanford.edu/~pavone/index.html)和[Leonidas Guibas](https://geometry.stanford.edu/?member=guibas)教授。
 
 我的研究聚焦于**构建能够学习、记忆和推理的 AI 智能体**，尤其关注**具身智能、与物理世界的交互以及软硬件协同设计**。此前我从事过三维芯片架构、AI 软硬件协同设计、类脑计算以及器件制备方面的研究。
-
-欢迎通过邮件联系我：**yizeliu@stanford.edu**。
 
 </div>
 </section>
