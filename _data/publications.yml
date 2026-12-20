@@ -94,6 +94,7 @@
 
 - title: "ReALSM: ReRAM-Assisted Liquid State Machine Architecture for Large-Scale and Low-Power Edge Computing"
   badge: "ICCAD 2024"
+  award: 'First Place award in ACM <a href="https://src.acm.org/">Student Research Competition</a>.'
   image: "images/lsmtu3.svg"
   image_alt: "ReALSM architecture"
   authors: '<span class="me">Yize Liu</span>, Zhichu Ren, Liang Zhao&#42;'
