@@ -359,9 +359,6 @@ html[lang^="zh"] .footer__name span { font-family: var(--sans); font-weight: 600
 .pub__title { font-weight: 700; font-size: 1.14rem; line-height: 1.35; letter-spacing: -0.01em; margin-bottom: 8px; }
 .project { align-items: center; }
 .project .pub__media img { aspect-ratio: 5 / 4; object-fit: cover; }
-.project .pub__title { text-wrap: balance; margin-bottom: 5px; }
-:lang(zh) .project .pub__title { text-wrap: wrap; }
-.project__lab { color: var(--seal-deep); font-size: 0.875rem; font-weight: 600; line-height: 1.45; margin-bottom: 8px; }
 .pub__authors { font-size: 0.95rem; color: var(--ink-2); line-height: 1.6; font-weight: 500; }
 .pub__authors a { border-bottom: 1px solid rgba(38, 37, 31, 0.35); }
 .pub__authors a:hover { color: var(--seal-deep); border-bottom-color: var(--seal); }
