@@ -283,6 +283,13 @@ html[lang^="zh"] .footer__name span { font-family: var(--sans); font-weight: 600
   margin: 0 0 1em;
 }
 .prose strong { font-weight: 700; }
+#about-me .prose > p:first-of-type a {
+  text-decoration: underline var(--seal) 1.5px;
+  text-underline-offset: 0.2em;
+}
+#about-me .prose > p:first-of-type a:is(:hover, :focus-visible) {
+  color: var(--seal-deep);
+}
 .prose em { font-style: italic; }
 
 /* ---- Timeline (education & research) ------------------------------------ */
