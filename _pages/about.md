@@ -19,7 +19,7 @@ redirect_from:
 {% include section-head.html num="01" title=site.data.i18n.en.sec.about %}
 <div class="prose" markdown="1">
 
-I am a PhD student majoring in Electrical Engineering at **Stanford University**, co-advised by Prof. [Marco Pavone](https://web.stanford.edu/~pavone/index.html) and [Leonidas Guibas](https://geometry.stanford.edu/?member=guibas).
+I am a PhD student at **Stanford University**, co-advised by Prof. [Marco Pavone](https://web.stanford.edu/~pavone/index.html) and [Leonidas Guibas](https://geometry.stanford.edu/?member=guibas).
 
 My research focuses on **building AI agents that learn, remember, and reason**, with a particular interest in **embodied intelligence, interaction with the physical world, and hardware–software co-design**. Previously I was working on 3D chip architecture, AI hardware/software codesign, Neuromorphic computing and Device fabrication.
 
