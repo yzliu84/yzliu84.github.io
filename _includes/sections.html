@@ -13,7 +13,7 @@
   {% if zh %}{% assign org = e.org_zh | default: e.org %}{% assign place = e.place_zh | default: e.place %}{% assign date = e.date_zh | default: e.date %}{% assign role = e.role_zh | default: e.role %}
   {% else %}{% assign org = e.org %}{% assign place = e.place %}{% assign date = e.date %}{% assign role = e.role %}{% endif %}
   <li class="entry">
-    <span class="stamp"><img src="{{ e.logo }}" alt="{{ e.org }} logo" loading="lazy"></span>
+    <span class="stamp"><img src="{{ e.logo }}" alt="{{ e.org | strip_html | escape }} logo" loading="lazy"></span>
     <div class="entry__body">
       <h3 class="entry__org">{{ org }}<span class="entry__place">{{ place }}</span></h3>
       <p class="entry__role">{{ role }}</p>
@@ -31,7 +31,7 @@
   {% if zh %}{% assign org = e.org_zh | default: e.org %}{% assign place = e.place_zh | default: e.place %}{% assign date = e.date_zh | default: e.date %}{% assign role = e.role_zh | default: e.role %}{% assign advisors = e.advisors_zh | default: e.advisors %}
   {% else %}{% assign org = e.org %}{% assign place = e.place %}{% assign date = e.date %}{% assign role = e.role %}{% assign advisors = e.advisors %}{% endif %}
   <li class="entry">
-    <span class="stamp"><img src="{{ e.logo }}" alt="{{ e.org }} logo" loading="lazy"></span>
+    <span class="stamp"><img src="{{ e.logo }}" alt="{{ e.org | strip_html | escape }} logo" loading="lazy"></span>
     <div class="entry__body">
       <h3 class="entry__org">{{ org }}<span class="entry__place">{{ place }}</span></h3>
       <p class="entry__role">{{ role }}{% if zh %}{{ t.supervised_by }}{% else %}{{ e.advisor_prefix | default: t.supervised_by }}{% endif %}{{ advisors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
